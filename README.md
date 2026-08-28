@@ -20,6 +20,7 @@ in place. The private beta still needs operator setup. See the [roadmap](#roadma
 exists and what is next.
 
 ## Architecture summary
+https://github.com/user-attachments/assets/048d311b-1128-42b4-915a-80a22e5ec1cf
 
 IssueFit is a pnpm workspace monorepo:
 
